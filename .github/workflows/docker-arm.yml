@@ -49,4 +49,4 @@ jobs:
           docker pull shrutikoranne/arm64-image:latest
           docker stop arm64-image || true
           docker rm arm64-image || true
-          docker run -d --name arm64-image -p 3000:3000 shrutikoranne/arm64-image:latest
+          docker run -d --name arm64-image -p 5000:5000 shrutikoranne/arm64-image:latest
