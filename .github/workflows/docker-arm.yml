@@ -49,4 +49,4 @@ jobs:
           docker pull shrutikoranne/arm64-test:latest
           docker stop arm64-test || true
           docker rm arm64-test || true
-          docker run -d --name arm64-test -p 5000:5000 shrutikoranne/arm64-test:latest
+          docker run -d --name arm64-test -p 5001:5001 shrutikoranne/arm64-test:latest
