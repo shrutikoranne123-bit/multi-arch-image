@@ -1,5 +1,5 @@
 # Use an ARM64-compatible base image
-FROM --platform=linux/arm64 node:20-alpine
+FROM node:20-alpine
 
 WORKDIR /app
 
