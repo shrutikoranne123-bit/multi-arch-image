@@ -26,7 +26,7 @@ jobs:
         if: github.event_name == 'push'
         uses: docker/login-action@v3
         with:
-          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
       # Build ARM64 image
@@ -34,7 +34,7 @@ jobs:
         run: |
           docker buildx build \
             --platform linux/arm64 \
-            -t your-dockerhub-username/sample-app:arm64 \
+            -t shrutikoranne/sample-app:arm64 \
             .
 
       # (Optional) Push image
@@ -43,6 +43,6 @@ jobs:
         run: |
           docker buildx build \
             --platform linux/arm64 \
-            -t your-dockerhub-username/sample-app:arm64 \
+            -t shrutikoranne/sample-app:arm64 \
             --push \
             .
