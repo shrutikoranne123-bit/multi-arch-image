@@ -1,10 +1,10 @@
 # Use an ARM64-compatible base image
-FROM node:20-alpine
+FROM node:18-alpine
 
 WORKDIR /app
 
 COPY package*.json ./
-RUN npm install --only=production
+RUN npm install --production
 
 COPY . .
 
